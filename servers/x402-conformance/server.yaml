@@ -1,0 +1,18 @@
+name: x402-conformance
+image: ghcr.io/atsp-protocol/x402-conformance:1.7.2
+type: server
+meta:
+  category: security
+  tags:
+    - security
+    - payments
+    - x402
+    - conformance
+    - testing
+about:
+  title: x402 Conformance
+  description: Payment-safety checks for x402 facilitators and paid APIs. Validates a 402 answer (P1-P7), runs a fault-injection probe against a resource server (R0-R10), and explains or shares a failure. It never pays and never touches mainnet; its probes sign test payments with a throwaway key that holds nothing.
+  icon: https://avatars.githubusercontent.com/u/344978516?s=200&v=4
+source:
+  project: https://github.com/atsp-protocol/x402-conformance
+  commit: a2431035795d74e026b817169971910b9d60285c
